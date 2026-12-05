@@ -1,0 +1,10 @@
+node_modules/
+dist/
+client/public/demo/
+.env
+.env.local
+server/data/db.json
+server/uploads/*
+!server/uploads/.gitkeep
+*.log
+
